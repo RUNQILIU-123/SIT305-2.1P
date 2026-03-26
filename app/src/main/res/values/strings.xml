@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string-array name="category_list">
+        <item>Currency</item>
+        <item>Fuel</item>
+        <item>Temperature</item>
+    </string-array>
+
+    <string-array name="currency_units">
+        <item>USD</item>
+        <item>AUD</item>
+        <item>EUR</item>
+        <item>JPY</item>
+        <item>GBP</item>
+    </string-array>
+
+    <!-- Fuel 类别里我们放：燃油效率 + 体积 + 距离（作业给了这些系数） -->
+    <string-array name="fuel_units">
+        <item>mpg</item>
+        <item>km/L</item>
+        <item>Gallon (US)</item>
+        <item>Liter</item>
+        <item>Nautical Mile</item>
+        <item>Kilometer</item>
+    </string-array>
+
+    <string-array name="temp_units">
+        <item>Celsius</item>
+        <item>Fahrenheit</item>
+        <item>Kelvin</item>
+    </string-array>
+</resources>
