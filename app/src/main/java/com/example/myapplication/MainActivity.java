@@ -139,7 +139,7 @@ public class MainActivity extends AppCompatActivity {
         }
     }
 
-    private double convertCurr。ency(String from, String to, double value) {
+    private double convertCurrency(String from, String to, double value) {
         double usdValue;
 
         switch (from) {
